@@ -1,0 +1,6 @@
+.DS_Store
+
+# Never commit real or confidential PDF files to a public forensics checklist repo
+*.pdf
+*.PDF
+*.qdf
