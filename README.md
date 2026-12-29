@@ -103,6 +103,7 @@ If you prefer not to install CLI tools (or need to redact bank statements, paysl
 - Redact & verify locally: [https://redactscrub.com/](https://redactscrub.com/)
 - Metadata-only scrubber: [https://redactscrub.com/remove-pdf-metadata/](https://redactscrub.com/remove-pdf-metadata/)
 - Security architecture notes: [https://redactscrub.com/security-architecture/](https://redactscrub.com/security-architecture/)
+- Zero-permission offline Chrome extension (quick risk scan & PII checks): [Chrome Web Store](https://chromewebstore.google.com/detail/jphmjellpgbfolanpjkleepmmkfclhbg) · [Open-source code](https://github.com/samxie7752/redactscrub-extension)
 
 ---
 
